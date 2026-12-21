@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Школа экстремального вокала в Москве — Kryukova Scream Lab</title>
+<meta name="description" content="Скрим, гроул, драйв и чистый вокал с Натальей Крюковой. Индивидуально, в Москве и онлайн. Первое занятие без предоплаты.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Roboto+Flex:opsz,slnt,wdth,wght@8..144,-10..0,25..151,100..1000&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-voice="clean" id="top">
+
+<svg class="defs" aria-hidden="true" focusable="false">
+  <filter id="voice" x="-6%" y="-20%" width="112%" height="140%" color-interpolation-filters="sRGB">
+    <feTurbulence id="noise" type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="3" result="n"/>
+    <feColorMatrix id="axis" in="n" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 0 0 0  0 0 0 0 1" result="map"/>
+    <feDisplacementMap id="tear" in="SourceGraphic" in2="map" scale="0" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="step-1" x="-6%" y="-40%" width="112%" height="180%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="5" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 0 0 0  0 0 0 0 1" result="map"/>
+    <feDisplacementMap in="SourceGraphic" in2="map" scale="0" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="step-2" x="-6%" y="-40%" width="112%" height="180%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="6" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 0 0 0  0 0 0 0 1" result="map"/>
+    <feDisplacementMap in="SourceGraphic" in2="map" scale="0" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</svg>
+
+<p class="draft">Макет для согласования. Действующий сайт: <a href="https://kryukovascreamlab.ru/">kryukovascreamlab.ru</a></p>
+
+<header class="top">
+  <a class="logo" href="#top"><img src="https://kryukovascreamlab.ru/assets/img/logo-ksl-small-transparent.release2.webp" width="280" height="157" alt="Kryukova Scream Lab"></a>
+  <nav class="nav" aria-label="Основная навигация">
+    <a href="#path">Обучение</a>
+    <a href="#teacher">Преподаватель</a>
+    <a href="#terms">Условия</a>
+    <a href="#contacts">Контакты</a>
+    <a href="https://kryukovascreamlab.ru/en/" lang="en" aria-label="English version">EN</a>
+    <a class="nav-cta" href="#signup">Записаться</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+  <img class="singer" src="https://kryukovascreamlab.ru/assets/img/teacher-natalya-kryukova-cutout.release.webp" width="760" height="1132" alt="Наталья Крюкова у микрофона">
+
+  <h1>Школа рок- и&nbsp;экстремального вокала Натальи&nbsp;Крюковой</h1>
+
+  <div class="phrase" id="phrase">
+    <p class="sr">Я больше не молчу</p>
+    <div class="ink" id="ink" aria-hidden="true">
+      <div class="line"><span class="glyphs">Я БОЛЬШЕ</span></div>
+      <div class="line"><span class="glyphs">НЕ МОЛЧУ</span></div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <div class="voices" data-voices="play" role="group" aria-label="Одна фраза, шесть голосов"></div>
+    <p class="about" id="about" aria-live="polite"></p>
+    <div class="action">
+      <a class="cta" data-telegram href="https://t.me/Elenril27" target="_blank" rel="noopener">Записаться на первое занятие</a>
+      <p class="terms">Без предоплаты. Купите абонемент на&nbsp;4&nbsp;занятия, и&nbsp;первое будет в&nbsp;подарок.</p>
+    </div>
+  </div>
+  </section>
+
+  <section class="block path" id="path">
+    <div class="head">
+      <h2>От первого урока до&nbsp;своего звука</h2>
+      <p>Ваша цель сейчас: <strong data-want></strong>. <a href="#top">Выбрать другой голос</a></p>
+    </div>
+    <ol class="steps">
+      <li>
+        <div class="step-ink" data-step="0" aria-hidden="true"></div>
+        <h3>Первое занятие</h3>
+        <p>Дыхание, опора и&nbsp;базовая координация. Начать можно с&nbsp;нуля.</p>
+      </li>
+      <li>
+        <div class="step-ink" data-step="1" aria-hidden="true"></div>
+        <h3>3–5 уроков</h3>
+        <p>Обычно уже слышны первые изменения. Упражнения подобраны под ваш голос и&nbsp;стиль.</p>
+      </li>
+      <li>
+        <div class="step-ink" data-step="2" aria-hidden="true"></div>
+        <h3>5–6 месяцев</h3>
+        <p>Регулярная практика даёт устойчивый результат: <span data-want></span>, который вы контролируете. На&nbsp;своих треках или на&nbsp;любимых.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="block safety" id="safety">
+    <h2>А&nbsp;голос не&nbsp;сорву?</h2>
+    <div class="prose">
+      <p class="lead">При корректной технике экстрим-вокал безопасен. Здоровье голоса здесь важнее расписания.</p>
+      <p>Нагрузку контролируем, интенсивность добавляем постепенно. Экстрим-вокал держится не&nbsp;на&nbsp;напряжении, а&nbsp;на&nbsp;расслаблении и&nbsp;свободе.</p>
+      <p>Пришли с&nbsp;больным горлом или осипли? Наталья адаптирует урок или предложит бесплатный перенос.</p>
+    </div>
+  </section>
+
+  <section class="block teacher" id="teacher">
+    <div class="head">
+      <h2>Учит та, кто сама кричит со&nbsp;сцены</h2>
+      <p>Наталья Крюкова — основатель и&nbsp;вокалистка двух метал-групп. Послушайте их до&nbsp;первого урока.</p>
+    </div>
+    <ul class="bands">
+      <li><a href="https://vk.ru/mutesofficial" target="_blank" rel="noopener"><span class="band">MUTES</span> <span class="where">Слушать во ВКонтакте</span></a></li>
+      <li><a href="https://music.yandex.ru/artist/5441911" target="_blank" rel="noopener"><span class="band">Your Screaming Silence</span> <span class="where">Слушать в Яндекс Музыке</span></a></li>
+    </ul>
+    <dl class="facts">
+      <div><dt>Опыт</dt><dd>Более 10&nbsp;лет на&nbsp;сцене и&nbsp;более 7&nbsp;лет преподавания.</dd></div>
+      <div><dt>Образование</dt><dd>Эстрадно-джазовый вокал, колледж «Консорт» им.&nbsp;Дж.&nbsp;Гершвина. Повышение квалификации по&nbsp;программе BVT&nbsp;Pro.</dd></div>
+      <div><dt>Техники</dt><dd>Белтинг, микст, фальцет, субтон, тванг, работа с&nbsp;резонансом, вокальное и&nbsp;атональное расщепление.</dd></div>
+      <div><dt>Стили</dt><dd>Heavy metal, modern metal, metalcore, post-hardcore, глэм-рок, панк, блюз, джаз, рэп и&nbsp;битбокс.</dd></div>
+    </dl>
+  </section>
+
+  <section class="block format" id="format">
+    <h2>Один на&nbsp;один. В&nbsp;Москве или онлайн</h2>
+    <div class="format-text">
+      <p class="lead">Групп нет. Программа, темп и&nbsp;упражнения строятся вокруг вашего голоса.</p>
+      <ul>
+        <li>Поём ваши треки или референсы, а&nbsp;не&nbsp;только упражнения.</li>
+        <li>Учимся работать с&nbsp;микрофоном: подача, техника, контроль звука.</li>
+        <li>Онлайн подключайтесь откуда угодно, на&nbsp;русском или английском.</li>
+        <li>Урок можно записывать для себя, по&nbsp;договорённости.</li>
+        <li>Много юмора. Так проще отпустить зажимы.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block terms-block" id="terms">
+    <div class="head">
+      <h2>Сначала попробуйте, потом платите</h2>
+      <p>Первое занятие проходит без предоплаты. После него выберите, как продолжить.</p>
+    </div>
+    <div class="options">
+      <div>
+        <h3>Абонемент на&nbsp;4&nbsp;занятия</h3>
+        <p>Первый урок становится подарком, впереди ещё 4&nbsp;занятия. Абонемент действует 2&nbsp;месяца с&nbsp;первого занятия по&nbsp;нему.</p>
+      </div>
+      <div>
+        <h3>Разовое занятие</h3>
+        <p>Оплачиваете только прошедший урок. Следующие разовые занятия оплачиваются заранее.</p>
+      </div>
+    </div>
+    <p class="cancel">Планы изменились? За&nbsp;12&nbsp;часов и&nbsp;раньше перенос бесплатный. Если внезапно заболели, бесплатный и&nbsp;позже. <a href="https://kryukovascreamlab.ru/rules/">Все правила занятий</a></p>
+  </section>
+
+  <section class="block faq" id="faq">
+    <h2>Ещё спрашивают</h2>
+    <div class="questions">
+      <details><summary>Можно ли освоить скрим с&nbsp;нуля?</summary><p>Да. Начнём с&nbsp;дыхания, опоры и&nbsp;базовой координации, параллельно разовьём чистый голос.</p></details>
+      <details><summary>Можно ли заниматься онлайн?</summary><p>Да. Онлайн подходит для большинства задач: техника, разбор песен, контроль прогресса и&nbsp;подготовка к&nbsp;выступлениям.</p></details>
+      <details><summary>Есть ли возрастные ограничения?</summary><p>Обычно мы работаем с&nbsp;подростками и&nbsp;взрослыми. Формат и&nbsp;нагрузка подбираются индивидуально после первого занятия.</p></details>
+      <details><summary>Что, если я&nbsp;пропущу первый урок?</summary><p>Предупредите заранее, и&nbsp;мы его перенесём. Если не&nbsp;предупредить, для повторной записи понадобится предоплата.</p></details>
+    </div>
+  </section>
+
+  <section class="block signup" id="signup">
+    <h2>Теперь ваша очередь</h2>
+    <p class="lead">Какой голос хотите освоить? Добавим его в&nbsp;сообщение, останется отправить.</p>
+    <div class="voices" data-voices="pick" role="group" aria-label="Голос для сообщения"></div>
+    <div class="action">
+      <a class="cta" data-telegram href="https://t.me/Elenril27" target="_blank" rel="noopener">Написать в&nbsp;Telegram</a>
+      <a class="second" href="https://vk.com/im?sel=5138317" target="_blank" rel="noopener">Написать во&nbsp;ВКонтакте</a>
+    </div>
+    <address id="contacts">
+      <p><a href="https://yandex.ru/maps/213/moscow/house/ulitsa_generala_yermolova_10_6/Z04YcwZlTEIPQFtvfXtyeH1qYA%3D%3D/" target="_blank" rel="noopener">Москва, улица Генерала Ермолова, 10/6</a><br>Рядом метро «Парк Победы»</p>
+      <p>Пн–Пт, 12:00–21:00</p>
+      <p><a href="mailto:hello@kryukovascreamlab.ru">hello@kryukovascreamlab.ru</a></p>
+    </address>
+  </section>
+</main>
+
+<footer>© 2026 Kryukova Scream Lab</footer>
+
+
+<script src="app.js"></script>
+</body>
+</html>
